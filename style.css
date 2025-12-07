@@ -1,0 +1,225 @@
+:root {
+    --primary: #1f6fb2;
+    --light: #e9f6ff;
+    --muted: #6c757d;
+    --card-bg: #f8fbff;
+}
+
+body {
+    font-family: 'Inter', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    background: #fff;
+    color: #222;
+}
+
+
+/* Top nav */
+
+.topbar {
+    background: var(--primary);
+    padding: .6rem 0;
+}
+
+
+/* HERO */
+
+.hero-section {
+
+    position: relative;
+    height: 1050px;
+    background-image: url('/Users/niloyshowrav/Documents/wateraid /img/25e579de-e1d1-4870-8f5f-2eb655fcf4f4.jpeg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    color: #fff;
+    margin-bottom: 30px;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 60px 0;
+}
+
+.hero-content .display-5 {
+    color: #fff;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+}
+
+/* Custom Registration Button */
+#registerNow {
+    background-color: #ffffff;
+    border-color: #5695E3;
+    color: #5695E3; 
+}
+
+/* Hover Effect */
+#registerNow:hover {
+    background-color: #407dc7; 
+    border-color: #407dc7;
+    color: #ffffff;
+}
+
+
+.custom-link {
+    color: #5695E3 !important; 
+    text-decoration: none;     
+}
+
+
+.custom-link img {
+    filter: invert(56%) sepia(68%) saturate(466%) hue-rotate(183deg) brightness(91%) contrast(95%);
+}
+
+/* Optional: Hover effect (Darker Blue) */
+.custom-link:hover {
+    color: #407dc7 !important;
+}
+.custom-link:hover img {
+    filter: invert(44%) sepia(96%) saturate(399%) hue-rotate(170deg) brightness(92%) contrast(89%);
+}
+
+/* The Custom Button Color */
+.btn-custom-submit {
+    background-color: #0369C3;
+    border-color: #0369C3;
+    color: #ffffff; 
+}
+
+
+.btn-custom-submit:hover {
+    background-color: #02529c; 
+    border-color: #02529c;
+    color: #ffffff;
+}
+
+/* Optional: Active/Click Effect */
+.btn-custom-submit:active {
+    background-color: #024b8f !important;
+    border-color: #024b8f !important;
+}
+/* Info cards */
+
+.info-card {
+    background: var(--card-bg);
+    border-radius: 12px;
+    min-height: 160px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.big-icon {
+    font-size: 40px;
+    color: var(--muted);
+}
+
+
+/* ABOUT */
+
+.about-section h3 {
+    color: var(--primary);
+    font-weight: 600;
+}
+
+.hero-img {
+    max-width: 360px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+
+/* footer */
+
+.footer {
+    margin-top: 30px;
+}
+
+
+/* Responsive adjustments */
+
+@media (max-width:768px) {
+    .hero-section {
+        height: 360px;
+    }
+    .hero-content {
+        padding: 30px 0;
+        text-align: center;
+    }
+    .hero-img {
+        max-width: 100%;
+    }
+}
+
+
+/* small alert */
+
+#regAlert.alert {
+    padding: .6rem .9rem;
+    border-radius: 8px;
+}
+
+/* FAQ Section */
+.faq-section {
+    background: var(--light);
+    min-height: calc(100vh - 200px);
+}
+
+.accordion-button {
+    font-weight: 600;
+    color: #000;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #fff;
+    color: var(--primary);
+}
+
+.accordion-button:focus {
+    box-shadow: none;
+    border-color: rgba(0,0,0,.125);
+}
+
+/* Registration Section */
+.registration-section {
+    background: var(--light);
+    min-height: calc(100vh - 200px);
+}
+
+/* Admin Section */
+.admin-section {
+    background: var(--light);
+    min-height: calc(100vh - 200px);
+}
+
+.nav-link.active {
+    font-weight: 600;
+}
+
+/* Registration List Table */
+.registration-item {
+    border-bottom: 1px solid #dee2e6;
+    padding: 1rem 0;
+}
+
+.registration-item:last-child {
+    border-bottom: none;
+}
+
+/* Hero background fallback */
+.hero-section {
+    background: linear-gradient(135deg, #1f6fb2 0%, #0d4a7a 100%);
+}
+
+/* Active nav link styling */
+.navbar-nav .nav-link.active {
+    color: #fff !important;
+    font-weight: 600;
+}

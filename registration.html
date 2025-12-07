@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Registration - Rainwater Convention 2025</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+   <!-- NAVBAR -->
+   <nav class="navbar navbar-expand-lg navbar-dark topbar">
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+            <img src="img/2187102.png" alt="Rainwater Convention Logo" width="30" height="30" class="me-2" style="filter: brightness(0) invert(1);">
+            
+            <span class="ms-1">Rainwater Convention 2025</span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="faqs.html">FAQs</a></li>
+                <li class="nav-item"><a class="nav-link" href="registration.html">Registration</a></li>
+                <li class="nav-item"><a class="btn btn-light ms-lg-3" href="admin.html">Admin Panel</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+    <!-- REGISTRATION SECTION -->
+    <section class="registration-section py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h1 class="display-4 fw-normal mb-3" style="color: #0369C3;">Event Registration</h1>
+                
+                <p class="lead text-secondary">
+                    Register for the Rainwater Convention 2025 and be part of the solution
+                </p>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="card shadow-sm mb-4">
+                        <div class="card-body p-4">
+                            <form id="registrationForm">
+                                <div class="mb-3">
+                                    <label for="fullName" class="form-label">Full Name <span class="text-danger">*</span></label>
+                                    <input type="text" class="form-control" id="fullName" placeholder="Enter your full name" required>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="email" class="form-label">Email Address <span class="text-danger">*</span></label>
+                                    <input type="email" class="form-control" id="email" placeholder="your.email@example.com" required>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="phone" class="form-label">Phone Number <span class="text-danger">*</span></label>
+                                    <input type="tel" class="form-control" id="phone" placeholder="+880-1234-567890" required>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="organization" class="form-label">Organization <span class="text-danger">*</span></label>
+                                    <input type="text" class="form-control" id="organization" placeholder="Your Organization" required>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="participationType" class="form-label">Participation Type <span class="text-danger">*</span></label>
+                                    <select class="form-select" id="participationType" required>
+                                        <option value="">Select participation type</option>
+                                        <option value="General">General</option>
+                                        <option value="Student">Student</option>
+                                        <option value="Speaker">Speaker</option>
+                                        <option value="Volunteer">Volunteer</option>
+                                        <option value="Exhibitor">Exhibitor</option>
+                                    </select>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="dietaryRestriction" class="form-label">Dietary Restriction</label>
+                                    <input type="text" class="form-control" id="dietaryRestriction" placeholder="Any dietary restrictions or allergies">
+                                </div>
+
+                                <div class="mb-4">
+                                    <label for="additionalComments" class="form-label">Additional Comments</label>
+                                    <textarea class="form-control" id="additionalComments" rows="3" placeholder="Any question or special requests?"></textarea>
+                                </div>
+
+                                <div class="d-grid">
+                                    <button type="submit" class="btn btn-lg btn-custom-submit">Submit Registration</button>
+                                </div>
+
+                                <div id="registrationAlert" class="mt-3" style="display:none;"></div>
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- Registration Information -->
+                    <div class="card shadow-sm">
+                        <div class="card-body p-4">
+                            <h5 style="color: #0369C3;">Registration Information</h5>
+                            <ul class="list-unstyled mb-0">
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Early bird discount available until February 15, 2025</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Confirmation email will be sent within 24 hours</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Payment instructions will be included in confirmation email</li>
+                                <li><i class="bi bi-check-circle-fill text-success me-2"></i>Certificates provided to all attendees</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <!-- FOOTER -->
+   <footer class="topbar text-white py-5">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <div class="col-md-4 text-center text-md-start mb-4 mb-md-0">
+                <div class="fw-bold fs-5 mb-3">Rainwater Convention 2025</div>
+                
+                <div class="d-flex justify-content-center justify-content-md-start gap-3">
+                    <a href="#" class="text-white"><i class="bi bi-facebook"></i></a>
+                    <a href="#" class="text-white"><i class="bi bi-linkedin"></i></a>
+                    <a href="#" class="text-white"><i class="bi bi-youtube"></i></a>
+                    <a href="#" class="text-white"><i class="bi bi-instagram"></i></a>
+                </div>
+            </div>
+
+            <div class="col-md-4 text-center mb-4 mb-md-0">
+                <p class="mb-0">
+                    Ready to Make a Difference? Register today and be part of the solution to global water challenges.
+                </p>
+            </div>
+
+            <div class="col-md-4 d-flex flex-column align-items-center align-items-md-end">
+                <a class="text-white text-decoration-none mb-2" href="index.html">Rainwater Convention 2025</a>
+                <a class="text-white text-decoration-none mb-2" href="index.html">Home</a>
+                <a class="text-white text-decoration-none mb-2" href="faqs.html">FAQs</a>
+                <a class="text-white text-decoration-none mb-2" href="registration.html">Registration</a>
+                <a class="text-white text-decoration-none" href="admin.html">Admin Portal</a>
+            </div>
+
+        </div>
+    </div>
+</footer>
+
+    <!-- Bootstrap JS + Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="registration.js"></script>
+</body>
+
+</html>
+
